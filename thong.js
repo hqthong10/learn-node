@@ -24,8 +24,11 @@ function aesDecryptWithKey(cipherData, $key) {
     }
 }
 
-const keyO = 'tXJDjCKrwQi8JXS5';
+// const keyO = 'tXJDjCKrwQi8JXS5';
+// const keyO = 'uXmM0r1AfDGhy4U+';
+const keyO = 'YnjihSBhpD9nuU+b';
+// 26445
 
-const arr = [];
+const arr = [''];
 const text = ''
 
