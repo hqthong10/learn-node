@@ -6,7 +6,7 @@ let args_m3u8_vertical_mp4 = [
   "-y",
   
   "-i",
-  "https://cdn.piepme.com/30508/videos/piep-Mq9dnprK17941076727211794107672721/hls/480p.m3u8",
+  "https://cdn.piepme.com/26987/videos/piep-FRTXVV2R17970460606421797046060642/hls/480p.m3u8",
   // "inp/CAU2.mp4",
   
   "-ss",
@@ -20,7 +20,7 @@ let args_m3u8_vertical_mp4 = [
   "-c:a",
   "copy",
 
-  "./out/cad-1992.mp4",
+  "./out/juki.mp4",
 ].concat();
 
 

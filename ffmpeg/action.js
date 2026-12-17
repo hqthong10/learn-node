@@ -1,4 +1,4 @@
-const { spawn } = require("child_process");
+import { spawn } from "child_process";
 
 // resize video
 let args_resize = [
@@ -14,10 +14,12 @@ let args_resize = [
 let args_m3u8_mp4 = [
   "-y",
   "-i",
-  'https://cdn.piepme.com/15392/livestream/15392.0a80e314aef3ffaac05eff06b3e84ffa/720p/index.m3u8',
+  
 
-  "-t",
-  "2:00",
+  'https://2bewebinaris-fra.s3.amazonaws.com/20716-LIVE-00002172/index.m3u8',
+
+  // "-t",
+  // "2:00",
 
 
   "-c:v",
@@ -28,8 +30,7 @@ let args_m3u8_mp4 = [
   "-bsf:a",
   "aac_adtstoasc",
 
-
-  "out/qua-tang-368.mp4",
+  "out/Live-20.03.2023-09h00-Nachhaltig-Umdenken-und-bis-zu-65-Baukosten-sparen.mp4",
 ].concat();
 
 // m3u8 to aac audio
@@ -331,7 +332,7 @@ function runCommand(step, args, callback) {
   return process;
 }
 
-runCommand("step1", args_mp4_mp4, () => {
+runCommand("step1", args_m3u8_mp4, () => {
   // runCommand("step2", args_2, () => {
   //   runCommand("step3", args_3, () => {});
   // });

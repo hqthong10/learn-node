@@ -1,7 +1,9 @@
-const CryptoJS = require('crypto-js');
+import CryptoJS from 'crypto-js';
 const AES_API_KEY = 'empeippiepme';
 const AES_API_IV = 'eippie';
 
+// pm2 logs PiepMe --lines=90000 | grep '11/12/2026' | grep 'm2020_insertoftabM100' | grep 'MỚI MỚI MỚI'
+// pm2 logs PiepMe --lines=90000 | grep '16/12/2026' | grep 'm2020_insertoftabM100' | grep 'MỚI MỚI MỚI'
 // key required size = 16 charater
 export function aesEncryptWithKey(message, $key) {
     if ($key === 'OFF') return message;
@@ -90,5 +92,18 @@ export function aesDecryptWithL000(cipherData, $key) {
     } catch (error) {
         console.log('-->cipherData', cipherData, '-->key', $key);
         console.log('descrypt->', error);
+    }
+}
+
+
+const ms = [
+];
+
+for (let i = 0; i < ms.length; i++) {
+    try {
+        const decrypted = aesDecryptWithKey(ms[i], 'YnjihSBhpD9nuU+b');
+        console.log(':', decrypted);
+    } catch (error) {
+        console.log('error', error);
     }
 }
